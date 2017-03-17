@@ -1,0 +1,1 @@
+Welcome, this project is to create a customer relations manager with a built in mail server. The application should allow multiple people to handle communications coming in via email and API (for integration into support desks). It should log all communication along with the person who sent it, also additional information can be added just like any normal CRM.
